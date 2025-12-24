@@ -1,0 +1,44 @@
+body{
+  margin:0 0;
+  background-color: lightblue;
+}
+
+
+nav {
+  background-color: whitesmoke;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  text-transform: capitalize;
+  color: lightblue;
+
+}
+
+.nav-center{
+  display: flex;
+}
+.nav-links{
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  margin-left: 100px;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  margin: 8rem;
+  align-items: center;
+  flex-direction: column;
+}
+a{
+  text-decoration: none;
+  
+}
+
+.btn{
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 1rem;
+  border: thin;
+}
